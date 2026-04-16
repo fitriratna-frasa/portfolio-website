@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+    list-style: none;
+    text-decoration: none;
+
+    scroll-behavior: smooth;    
+}
+
+:root {
+    --primary-color: #edf3feae;
+    --secondary-color: #2F3E5C;
+    --accent-color: #5789e9;
+    --gradient-color: linear-gradient(90deg, #5789e9, #2f5fd6);
+    --gradient-color-reverse: linear-gradient(90deg, #2f5fd6, #5789e9);
+    --background-color: #f5f9ff;
+}
+
+body {
+    /* background: linear-gradient(90deg, #8bb3ff, #5384ff); */
+    background-color: #eff6ff;
+    /* background: linear-gradient(180deg, #f8fbff, #eef5ff); */
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+}
+/* NAVBAR - Logo */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    background-color: #edf3feae;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06),
+                0 2px 5px rgba(0, 0, 0, 0.03),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+nav .logo {
+    background: var(--gradient-color);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;;
+    font-size: 1.3rem;
+    font-weight: 650;
+    transition: 0.3s ease-in-out;
+}
+nav .logo:hover {
+    transform: scale(1.1);
+    /* color: var(--secondary-color); */
+}
+nav .logo:active {
+    transform: scale(1);
+    /* color: var(--accent-color); */
+}
+/* NAVBAR - Links */
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+li a {
+    position: relative;
+    color: var(--secondary-color);
+    font-weight: 300;
+}
+li a::before {
+    content: '';
+    position: absolute;
+    height: 3.5px;
+    width: 100%;
+    left: 0;
+    bottom: -5px;
+    border-radius: 1rem;
+    background: var(--gradient-color);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.3s ease-in-out;
+}
+li a:hover::before {
+    transform: scaleX(1);
+}
+li a:hover {
+    background: var(--gradient-color);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+/* NAVBAR - Download Button */
+nav .download-btn {
+    text-wrap: nowrap;
+    background: var(--gradient-color);
+    padding: 0.5rem 1rem;
+    border-radius: 0.8rem;
+    color: #fff;
+    transition: 0.3s ease-in-out;
+}
+.download-btn:hover {
+    transform: scale(1.04);
+}
+.download-btn:active {
+    transform: scale(1);
+}
+/* NAVBAR - Hamburger Toggle Button */
+.toggle-btn {
+    font-size: 1.7rem;
+    color: var(--accent-color);
+    cursor: pointer;
+    display: none;
+}
+
+/* SECTION */
+section {
+    position: relative;
+    min-height: 100vh;
+    padding: 8rem 12%;
+    width: 100%;
+}
+/* SECTION - Home */
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.home .text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    color: var(--secondary-color);
+}
+.home .text h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
