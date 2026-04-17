@@ -16,11 +16,12 @@
     --accent-color: #5789e9;
     --gradient-color: linear-gradient(90deg, #5789e9, #2f5fd6);
     --gradient-color-reverse: linear-gradient(90deg, #2f5fd6, #5789e9);
-    --background-color: #f5f9ff;
+    /* --background-color: #f5f9ff; */
+    --background-color: #eff6ff;
 }
 
 body {
-    /* background: linear-gradient(90deg, #8bb3ff, #5384ff); */
+    /* background: linear-gradient(90deg, #a9c7ff, #7aa0ff); */
     background-color: #eff6ff;
     /* background: linear-gradient(180deg, #f8fbff, #eef5ff); */
 }
@@ -133,15 +134,125 @@ section {
     justify-content: center;
     align-items: center;
 }
-.home .text {
+.home-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+.home img {
+    width: 30vw;
+    border-radius: 50%;
+}
+.home-content {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
     text-align: center;
-    color: var(--secondary-color);
+    gap: 1.5rem;
 }
-.home .text h1 {
-    font-size: 3rem;
-    margin-bottom: 0.5rem;
+.text h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    opacity: 0.8;
+}
+.text h1 {
+    font-size: 3.5rem;
+    font-weight: 600;
+}
+h1 span {
+    background: var(--gradient-color);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;;
+}
+.text h3 {
+    font-size: 1.5rem;
+}
+.text p {
+    font-size: 1rem;
+    color: var(--secondary-color);
+    margin: 1rem 0 0 0;
+}
+
+
+/* TEXT ANIMATION */
+.text-animation span::before {
+    content: "UI/UX Designer";
+    color: transparent;
+    background: var(--gradient-color);
+    background-clip: text;
+    animation: switchText 6s infinite;
+}
+
+.text-animation span::after {
+    content: '';
+    /* border-right: 2px solid var(--accent-color); */
+    /* margin-left: 5px; */
+    animation: blink 0.7s infinite;
+}
+
+@keyframes switchText {
+    0%, 49% {
+        content: "UI/UX Designer";
+    }
+    50%, 100% {
+        content: "Web Developer";
+    }
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* HOME BUTTON */
+.home-btn {
+    display: flex;
+    gap: 1.5rem;
+}
+.btn {
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    border: 2px solid transparent;
+
+    background: 
+        linear-gradient(var(--background-color), var(--background-color)) padding-box,
+        var(--gradient-color) border-box;
+
+    color: var(--accent-color);
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+.btn:hover {
+    background: 
+        var(--gradient-color) padding-box,
+        var(--gradient-color) border-box;
+
+    color: white;
+    transform: scale(1.05) translateY(3px);
+}
+
+
+/* SOCIAL ICONS */
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    background: transparent;
+    border: 0.2rem solid var(--accent-color);
+    font-size: 1.8rem;
+    border-radius: 50%;
+    color: var(--accent-color);
+    margin: 1rem 1.5rem 1rem 0;
+    transition: 0.3s ease;
+}
+.social-icons a:hover {
+    color: white;
+    transform: scale(1.1) translateY(-3px);
+    background-color: var(--accent-color);
 }
