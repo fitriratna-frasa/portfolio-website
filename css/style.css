@@ -225,6 +225,7 @@ h1 span {
     gap: 1.5rem;
 }
 .btn {
+    display: inline-block;
     padding: 0.5rem 1rem;
     border-radius: 10px;
     border: 2px solid transparent;
@@ -312,7 +313,49 @@ section {
 }
 
 /* SECTION - Projects */
-
+.projects .section-title {
+    text-align: center;
+}
+.projects-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-content {
+    width: 350px;
+    background-color: var(--background-color);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    margin: 2rem;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+}
+.card-content:hover {
+    transform: scale(1.02) translateY(-5px);
+}
+.card-content img {
+    width: 100%;
+    transition: 0.3s ease-in-out;
+}
+.card-content img:hover {
+    transform: scale(1.05);
+}
+.card-content .text {
+    padding: 0.5rem 1rem;
+    text-align: center;
+}
+.card-content .text h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.card-content .text p {
+    font-size: 0.95rem;
+    color: #727272;
+    margin: 0.5rem 0 1rem 0;
+}
+.card-content .text .btn {
+    margin-bottom: 1rem;
+}
 
 /* SECTION - Contact */
 .contact .section-title {
