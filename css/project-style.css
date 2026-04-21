@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+    text-decoration: none;
+    list-style: none;
+
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary-color: #edf3feae;
+    --secondary-color: #2F3E5C;
+    --accent-color: #5789e9;
+    --gradient-color: linear-gradient(90deg, #5789e9, #2f5fd6);
+    --gradient-color-reverse: linear-gradient(90deg, #2f5fd6, #5789e9);
+    --background-color: #edf3fb;
+}
+
+body {
+    background: var(--background-color);
+    padding: 2rem;
+}
+
+/* container biar gak terlalu lebar */
+.project-container {
+    max-width: 1100px;
+    margin: 6rem auto;
+}
+
+/* back button */
+.back-nav {
+    margin-bottom: 2rem;
+}
+
+.back-nav a {
+    color: var(--accent-color);
+    font-weight: 500;
+}
+
+/* layout utama */
+.project {
+    display: flex;
+    gap: 4rem;
+    align-items: flex-start;
+}
+
+/* gambar */
+.project-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.project-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* konten */
+.project-content {
+    flex: 1;
+}
+
+.tag {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    background: rgba(87,137,233,0.1);
+    color: var(--accent-color);
+    border-radius: 999px;
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+.project-content h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: var(--secondary-color);
+    opacity: 0.8;
+    margin-bottom: 1.5rem;
+}
+
+.project-details h2 {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+}
+
+.project-details p {
+    margin-top: 0.5rem;
+    line-height: 1.6;
+    color: var(--secondary-color);
+}
+
+/* responsive */
+@media (max-width: 768px) {
+    .project {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .project-image img {
+        max-width: 100%;
+    }
+}
