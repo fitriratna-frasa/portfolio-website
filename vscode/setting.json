@@ -1,6 +1,4 @@
 {
   "editor.suggestOnTriggerCharacters": false,
-  "liveServer.settings.port": 5501,
-  "github.copilot.enable": false,
   "editor.inlineSuggest.enabled": false
 }

@@ -41,7 +41,7 @@ nav {
     justify-content: center;
     align-items: center;
     gap: 5rem;
-    background-color: rgba(242, 247, 255, 0.85);;
+    background-color: rgba(242, 247, 255, 0.85);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     border-radius: 1rem;
@@ -77,6 +77,7 @@ li a {
     position: relative;
     color: var(--secondary-color);
     font-weight: 300;
+    text-wrap: nowrap;
 }
 li a::before {
     content: '';
@@ -100,6 +101,7 @@ li a:hover {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
+
 /* NAVBAR - Download Button */
 nav .download-btn {
     text-wrap: nowrap;
