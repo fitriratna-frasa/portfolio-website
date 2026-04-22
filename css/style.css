@@ -16,15 +16,11 @@
     --accent-color: #5789e9;
     --gradient-color: linear-gradient(90deg, #5789e9, #2f5fd6);
     --gradient-color-reverse: linear-gradient(90deg, #2f5fd6, #5789e9);
-    /* --background-color: #f5f9ff; */
     --background-color: #edf3fb;
 }
 
 body {
-    /* background: linear-gradient(90deg, #a9c7ff, #7aa0ff); */
-    /* background: #eff6ff; */
     background: #f5f7fb;
-    /* background: linear-gradient(180deg, #f8fbff, #eef5ff); */
 }
 
 /* HEADER */
@@ -201,8 +197,6 @@ h1 span {
 
 .text-animation span::after {
     content: '';
-    /* border-right: 2px solid var(--accent-color); */
-    /* margin-left: 5px; */
     animation: blink 0.7s infinite;
 }
 
