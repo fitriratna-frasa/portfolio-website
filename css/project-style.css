@@ -14,7 +14,6 @@ html {
 
 :root {
     --primary-color: #edf3feae;
-    --secondary-color: #2F3E5C;
     --accent-color: #5789e9;
     --gradient-color: linear-gradient(90deg, #5789e9, #2f5fd6);
     --gradient-color-reverse: linear-gradient(90deg, #2f5fd6, #5789e9);
@@ -29,7 +28,7 @@ body {
 /* container biar gak terlalu lebar */
 .project-container {
     max-width: 1100px;
-    margin: 6rem auto;
+    margin: 4rem auto;
 }
 
 /* back button */
@@ -81,12 +80,6 @@ body {
 .project-content h1 {
     font-size: 2.2rem;
     margin-bottom: 0.5rem;
-}
-
-.subtitle {
-    color: var(--secondary-color);
-    opacity: 0.8;
-    margin-bottom: 1.5rem;
 }
 
 .project-details h2 {
