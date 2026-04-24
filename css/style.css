@@ -12,10 +12,8 @@
 
 :root {
     --primary-color: #edf3feae;
-    --secondary-color: #2F3E5C;
     --accent-color: #5789e9;
     --gradient-color: linear-gradient(90deg, #5789e9, #2f5fd6);
-    --gradient-color-reverse: linear-gradient(90deg, #2f5fd6, #5789e9);
     --background-color: #edf3fb;
 }
 
@@ -468,7 +466,7 @@ footer a:active {
 }
 
 /* MEDIA QUERIES */
-@media (max-width: 768px) {
+@media (max-width: 992px) {
     .contact-content {
         flex-direction: column;
         gap: 30px;
@@ -477,5 +475,11 @@ footer a:active {
     .contact-text,
     form {
         flex: 1;
+    }
+}
+@media (max-width: 768px) {
+    .contact-content {
+        flex-direction: column;
+        gap: 30px;
     }
 }
